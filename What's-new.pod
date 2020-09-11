@@ -1,7 +1,6 @@
 <html>
 	
 <head>
-	<title>What's new</title>
 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="generator" content="HelpNDoc Professional Edition 4.7.0.681">
 	<meta name="keywords" content="Version History">
@@ -40,10 +39,6 @@
 <body>
 
 <div id="topic_header">
-			<div id="topic_header_content">
-				<h1 id="topic_header_text">What's new</h1>
-				
-				</div>
 			<div id="topic_header_nav">
 				<a href="FAQs.html"><img src="img/arrow_left.png" alt="Previous"/></a>
 				
