@@ -1,3 +1,3 @@
-- [Introduction](#Home)
+- [Introduction](Home)
   * [FAQs](FAQs)
 
