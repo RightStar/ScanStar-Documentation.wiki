@@ -1,1 +1,3 @@
-ScanStar Documentation
+- [Introduction](#Home)
+  * [FAQs](#FAQs)
+
