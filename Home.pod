@@ -70,12 +70,6 @@
 <p class="rvps4"><span class="rvts6"><br/></span></p>
 <p></p>
 </div>
-	
-	<div id="topic_footer">
-
-			<div id="topic_footer_content">
-				Copyright &copy; 2020 by RightStar Systems. All Rights Reserved.</div>
-		</div>
 	</body>
 	
 </html>
