@@ -1,3 +1,3 @@
 - [Introduction](#Home)
-  * [FAQs](/FAQs)
+  * [FAQs](#FAQs)
 
