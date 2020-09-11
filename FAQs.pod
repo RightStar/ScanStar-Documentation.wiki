@@ -1,0 +1,93 @@
+<html>
+	
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="generator" content="HelpNDoc Professional Edition 4.7.0.681">
+	<meta name="keywords" content="">
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+	<script type="text/javascript" src="js/jquery.min.js"></script>
+	<script type="text/javascript" src="js/hnd.js"></script>
+	<script type="text/javascript">
+		$(document).ready(function()
+		{
+			if (top.frames.length == 0)
+			{
+				var sTopicUrl = top.location.href.substring(top.location.href.lastIndexOf("/") + 1, top.location.href.length);
+				top.location.href = "default.htm?" + sTopicUrl;
+			}
+			else if (top && top.FrameTOC && top.FrameTOC.SelectTocItem)
+			{
+				top.FrameTOC.SelectTocItem("FAQs");
+			}
+		});
+	</script>
+	
+	</head>
+
+<body>
+
+<div id="topic_header">
+			<div id="topic_header_content">
+				
+			<div id="topic_header_nav">
+				<a href="./Home">< Previous</a>
+				&nbsp;&nbsp;&nbsp;
+				<a href="./What's-new">Next ></a>
+				
+				</div>
+			<div class="clear"></div>
+		</div>
+	<div id="topic_content">
+		
+<p></p>
+<p class="rvps9"><span class="rvts18"><h3>ScanStar v3.8.x</h3></span><span class="rvts16"> </span>
+<span class="rvts19"><h3>Frequently Asked Questions (FAQ)</h3></span></p>
+<ul style="text-indent: 0px; margin-left: 49px; list-style-position: outside;">
+<li style="margin-left: 0px" class="rvps10"><span class="rvts17">Is this solution compatible with the iPhone?&nbsp; </span></li>
+<ul style="text-indent: 0px; margin-left: 47px; list-style-position: outside;">
+<li style="margin-left: 0px" class="rvps8"><span class="rvts17">Yes</span></li>
+</ul></ul>
+
+<ul style="text-indent: 0px; margin-left: 49px; list-style-position: outside;">
+<li style="margin-left: 0px" class="rvps10"><span class="rvts17">Is a server required for ScanStar?&nbsp; </span></li>
+<ul style="text-indent: 0px; margin-left: 47px; list-style-position: outside;">
+<li style="margin-left: 0px" class="rvps8"><span class="rvts17">The only requirement at this time is a smartphone with a camera running Android </span><span class="rvts6">v4.4 or higher or iOS 11.2 and higher</span><span class="rvts17">.</span></li>
+</ul></ul>
+
+<ul style="text-indent: 0px; margin-left: 49px; list-style-position: outside;">
+<li style="margin-left: 0px" class="rvps10"><span class="rvts17">How can I integrate this with my ITSM solution?&nbsp; </span></li>
+<ul style="text-indent: 0px; margin-left: 47px; list-style-position: outside;">
+<li style="margin-left: 0px" class="rvps8"><span class="rvts17">We are currently working on a number of integrations at this time. &nbsp;Supported platforms include, but are not limited to:</span></li>
+</ul></ul>
+<ul style="text-indent: 0px; margin-left: 24px; list-style-position: outside; list-style-type: disc;"><ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: circle;"><ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: square;">
+<li style="margin-left: 0px" class="rvps11"><span class="rvts17">Riada Insight server and cloud</span></li>
+<li style="margin-left: 0px" class="rvps11"><span class="rvts17">Atlassian JIRA server and cloud</span></li>
+<li style="margin-left: 0px" class="rvps11"><span class="rvts17">BMC FootPrints v12 - with Microsoft SQL Server 2008 or higher database.</span></li>
+<li style="margin-left: 0px" class="rvps11"><span class="rvts17">BMC Remedyforce Service Desk</span></li>
+<li style="margin-left: 0px" class="rvps11"><span class="rvts17">BMC Client Management - with Microsoft SQL Server 2008 or higher database.</span></li>
+<li style="margin-left: 0px" class="rvps11"><span class="rvts17">BMC Remedy v9 and higher</span></li>
+</ul></ul></ul>
+<p></p>
+</div>
+	
+	<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; 2017 by RightStar Systems. All Rights Reserved.</div>
+		</div>
+	</body>
+	
+</html>
+
