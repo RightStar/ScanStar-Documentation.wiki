@@ -11,6 +11,6 @@ The existing ScanStar Integration Engine will remain the foundation of the set o
 Support for the following technologies has been added:
 * On-board Camera - Allows capture of barcode tags as well as the acquisition of images to assign to assets.  
 * Purpose built enterprise scanners with physical trigger image scanning integration
-* * Zebra  
-bq. Janam
-* * Panasonic
+  * Zebra  
+  * Janam
+  * Panasonic
