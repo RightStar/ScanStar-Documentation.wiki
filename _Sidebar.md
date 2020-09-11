@@ -1,4 +1,4 @@
   * [Introduction](Home)
     * [FAQs](FAQs)
-  * [What's new](Home)
+  * [What's new](What's-new)
 
