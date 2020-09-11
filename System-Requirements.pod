@@ -5,11 +5,11 @@
 
 	<meta name="keywords" content=", , Server Requirements, Scanner Requirements, Security Token">
 	
-	<link type="text/css" rel="stylesheet" media="all" href="/css/reset.css" />
-	<link type="text/css" rel="stylesheet" media="all" href="/css/base.css" />
-	<link type="text/css" rel="stylesheet" media="all" href="/css/hnd.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="./css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="./css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="./css/hnd.css" />
 	<!--[if lte IE 8]>
-		<link type="text/css" rel="stylesheet" media="all" href="/css/ielte8.css" />
+		<link type="text/css" rel="stylesheet" media="all" href="./css/ielte8.css" />
 	<![endif]-->
 	<style type="text/css">
 		#topic_header
