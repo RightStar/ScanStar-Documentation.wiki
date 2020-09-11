@@ -9,7 +9,7 @@
 
 **Q** How can I integrate this with my ITSM solution?  
 > **A** We are currently working on a number of integrations at this time.  Supported platforms include, but are not limited to:
-* Riada Insight server and cloud
+  * Riada Insight server and cloud
   * Atlassian JIRA server and cloud
   * BMC FootPrints v12 - with Microsoft SQL Server 2008 or higher database.
   * BMC Remedyforce Service Desk
