@@ -3,7 +3,6 @@
 <head>
 	<title>Introduction</title>
 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta name="generator" content="HelpNDoc Professional Edition 4.7.0.681">
 	<meta name="keywords" content="">
 	
 	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
