@@ -1,4 +1,4 @@
-What is ScanStar for Smartphones?
+### What is ScanStar for Smartphones?
 
 <img src="images/About.png">
 
