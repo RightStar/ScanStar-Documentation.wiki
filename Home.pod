@@ -50,7 +50,7 @@
 		
 <p></p>
 <h3 class="rvps3"><span class="rvts0"><span class="rvts7">What is ScanStar for Smartphones?</span></span></h3>
-<p class="rvps2"><img src="../images/Get Started.png"></p>
+<p class="rvps2"><img src="./images/Get Started.png"></p>
 
 <p class="rvps2"><span class="rvts6">ScanStar for Smartphones is the logical extension of our existing ScanStar barcode acquisition and data manipulation application. &nbsp;The new smartphone version of ScanStar will introduce new technology and new functionality to a new set of popular platforms; iOS and Android OS. &nbsp;These operating systems are widely used on smartphones today and are being adopted by purpose-built scanner manufacturers as well (Android OS in the case of the later).</span></p>
 
