@@ -67,11 +67,6 @@
 <p></p>
 </div>
 	
-	<div id="topic_footer">
-
-			<div id="topic_footer_content">
-				Copyright &copy; 2017 by RightStar Systems. All Rights Reserved.</div>
-		</div>
 	</body>
 	
 </html>
