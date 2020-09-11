@@ -1,0 +1,248 @@
+<html>
+	
+<head>
+	<title>What's new</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="generator" content="HelpNDoc Professional Edition 4.7.0.681">
+	<meta name="keywords" content="Version History">
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+	<script type="text/javascript" src="js/jquery.min.js"></script>
+	<script type="text/javascript" src="js/hnd.js"></script>
+	<script type="text/javascript">
+		$(document).ready(function()
+		{
+			if (top.frames.length == 0)
+			{
+				var sTopicUrl = top.location.href.substring(top.location.href.lastIndexOf("/") + 1, top.location.href.length);
+				top.location.href = "default.htm?" + sTopicUrl;
+			}
+			else if (top && top.FrameTOC && top.FrameTOC.SelectTocItem)
+			{
+				top.FrameTOC.SelectTocItem("Whatsnew");
+			}
+		});
+	</script>
+	
+	</head>
+
+<body>
+
+<div id="topic_header">
+			<div id="topic_header_content">
+				<h1 id="topic_header_text">What's new</h1>
+				
+				</div>
+			<div id="topic_header_nav">
+				<a href="FAQs.html"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				<a href="GettingStarted.html"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				</div>
+			<div class="clear"></div>
+		</div>
+	<div id="topic_content">
+		
+<p></p>
+<p class="rvps9"><span class="rvts23">ScanStar Smartphone Version History</span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.59</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Edit workflows: fixed incorrect field formatting (expands) when data exceeds the screen width.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Audit Properties configuration: replaced manual editing with drop down lists to pick fields.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Track: default common fields is now optional and can be configured in the Preferences -&gt; Advance Settings.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Audit: optimized scanning process.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Offline:</span></li>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: circle;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Fixed audit to display the right assets for selected tab.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Fixed password validation on subsequent logins.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Unable to save field property changes.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Ability to update Licensed Assets Filter.</span></li>
+</ul></ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.58</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Insight connector changes/fixes:</span></li>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: circle;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Search field is based on sort column now</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Ability to search by any common object type attribute</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Support for reference object filter </span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Support for custom Statuses</span></li>
+</ul>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Remedyforce connector: Fixed incorrect date only field format issue</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Barcode scan Accept prompt is now optional and configurable in the preferences.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Support for Date only expression as default value in a field.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Fixed UI issues in dark theme on iPhone.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Fixed attachment issue on iOS devices.</span><span class="rvts26"> &nbsp; &nbsp; &nbsp; &nbsp;</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Audit UI changes: </span></li>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: circle;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Buttons to display assets to be audited and audited in separate lists.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps14"><span class="rvts26">Ability to manually search on configured scan and display fields.</span></li>
+</ul></ul>
+<p class="rvps12"><span class="rvts26"><br/></span></p>
+<p class="rvps12"><span class="rvts26"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.56</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Fixed Remedyforce login issue.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Fixed BCM Receive assets issue with an invalid Device Group Id.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Fixed activity indicator issue when saving an asset.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Remedyforce: fixed format for date fields. </span></li>
+</ul>
+<p class="rvps13"><span class="rvts26"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.50</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Remedyforce bug fixes.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Fixed configuration file sharing issue specific to iPads.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Workflows: expression defined in default value for a field is not resolved when user edits the field.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Offline mode: app crashes when scanning data into a reference field.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Check assets workflow.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">System and user permissions.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.41</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">German localization fixes.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">InsightCloud bug fixes.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts25"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.40</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">ServiceNow integration is supported.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">App does not login from welcome screen when Remember Me is enabled.</span></li>
+<li class="rvps13"><span class="rvts26">Remedyforce: reference fields not being recognized as scan fields when configured.</span></li>
+<li class="rvps13"><span class="rvts26">Remedyforce: ScanOnce feature not working as intended.</span></li>
+<li class="rvps13"><span class="rvts26">InsightCloud: fixed linking asset / issue upon issue creation.</span></li>
+<li class="rvps13"><span class="rvts26">Configuration: prevent configuring all ScanFields as ScanOnce</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.35</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Insight Cloud: app now supports Insight Cloud version.</span></li>
+<li class="rvps13"><span class="rvts26">Date Picker: switched date picker control due to compatibility issues with latest Android/iOS versions.</span></li>
+<li class="rvps13"><span class="rvts26">Insight: Assets and Users picklist search capability. User picklist scrolling. </span></li>
+<li class="rvps13"><span class="rvts26">Access About screen from workflows menu to display license info. </span></li>
+<li class="rvps13"><span class="rvts26">Remedy: Receive, Track, Verify: clicking on menu crashes the app.</span></li>
+<li class="rvps13"><span class="rvts26">Insight:Error when attaching picture taken with camera.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts25"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.32</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Insight Cloud integration is supported now.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts26">Preferences: all updated info is lost when app loses focus.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.24</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">BMC Client Management: fixed object error when updating assets created with BCM Client/Discovery</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Preferences: all updated info is lost when app loses focus.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.21</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">ITSM Type is visible only when count is 2 or more.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">ScanView default is set to 40.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">AssetForm: errors/exceptions logged to app error log file.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Preferences: menu option actions now display appropriate messages.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Insight - users can now add a comment.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">UI enhancements: consistent fonts, layout. Moved field images into the field. Fixed overlap of text over image.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Insight: ability to create new reference objects on the fly.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.20</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Off-line mode: display message after menu selections in Preferences.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Off-line mode: app crashes when copying db to downloads and if no db exists in downloads.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Incident create configuration: unable to select fields and add to Incident form.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Incident update: unable to save incident changes.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.18</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">BMC Client Management: ability to search users by name in lookup.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.17</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">BMC Client Management: configurable user group for pick list.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">BMC Client Management: enumerated list for applicable Financial Asset Management fields. </span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.16</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">BMC Client Management: incorrect license count validation for specified device group.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Off-line mode: 2D imager trigger scanning support for Janam XT20.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.15</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">BMC Client Management - optional use of alternate device group in place of default 'All Devices' group to track devices.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.14</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Barcode Scanning: addressed inconsistencies in Track workflow when barcode fields are of reference type (allows picking data from a related list).</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Incident Creation: app now supports creating incidents and viewing linked incidents for existing assets. </span></li>
+</ul>
+<p class="rvps12"><span class="rvts24"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.12</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Barcode Scanning: app is unable to read 4 character code 39 symbology.</span></li>
+</ul>
+<p class="rvps12"><span class="rvts24"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.11</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Receive: auto save on a barcode scan is now optional.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Receive: scanning sequence is off when form contains scan once fields.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.10</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Fix for sharing config file issue on Android platform.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Signature Pad display on workflow screens are now optional.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Insight: search query optimization.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Picker (dropdown) fields can can now be configured as scannable fields.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Audit: scan search resulting with multiple assets now doesn't audit them automatically.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Receive: ability to configure a scan field to be scanned only once per session.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.6</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Janam scanning integration: app now supports reading barcode from Janam built in laser/imager.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Remedy: error creating Asset/People relationship when People company info is unavailable. </span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.4</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Option to configure Licensed Assets Filtering.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Ability to configure parse and map substrings of barcode data.</span></li>
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">Configuration - addressed minor inconsistencies with pick lists on various screens.</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts21">ScanStar v3.8.2</span></p>
+<ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
+<li style="margin-left: 0px; text-indent: 0px" class="rvps12"><span class="rvts24">License validation fails when the URL in Preferences contains a '/'</span></li>
+</ul>
+<p class="rvps13"><span class="rvts21"><br/></span></p>
+<p class="rvps13"><span class="rvts20"><br/></span></p>
+<p></p>
+</div>
+	
+	<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; 2017 by RightStar Systems. All Rights Reserved.</div>
+		</div>
+	</body>
+	
+</html>
+
