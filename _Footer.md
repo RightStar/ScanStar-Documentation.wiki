@@ -1,0 +1,1 @@
+Copyright &copy; 2020 by RightStar Systems. All Rights Reserved.
