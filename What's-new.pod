@@ -42,7 +42,7 @@
 			<div id="topic_header_nav">
 				<a href="./FAQs">< Previous</a>
 				&nbsp;&nbsp;&nbsp;
-				<a href="../Getting%20Started">Next ></a>
+				<a href="./Getting%20Started">Next ></a>
 				
 				</div>
 			<div class="clear"></div>
