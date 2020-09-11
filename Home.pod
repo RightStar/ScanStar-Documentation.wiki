@@ -49,14 +49,14 @@
 	<div id="topic_content">
 		
 <p></p>
-<h1 class="rvps3"><span class="rvts0"><span class="rvts7">What is ScanStar for Smartphones?</span></span></h1>
-<p class="rvps2"><img alt="" style="padding : 1px;" src="lib/NewItem256.png"></p>
-<p class="rvps2"><span class="rvts6"><br/></span></p>
+<h3 class="rvps3"><span class="rvts0"><span class="rvts7">What is ScanStar for Smartphones?</span></span></h3>
+<p class="rvps2"><img src="../images/Get Started.png"></p>
+
 <p class="rvps2"><span class="rvts6">ScanStar for Smartphones is the logical extension of our existing ScanStar barcode acquisition and data manipulation application. &nbsp;The new smartphone version of ScanStar will introduce new technology and new functionality to a new set of popular platforms; iOS and Android OS. &nbsp;These operating systems are widely used on smartphones today and are being adopted by purpose-built scanner manufacturers as well (Android OS in the case of the later).</span></p>
-<p class="rvps2"><span class="rvts6"><br/></span></p>
+
 <p class="rvps2"><span class="rvts6">The existing ScanStar Integration Engine will remain the foundation of the set of integrations to ITSM and ITAM products supported today as well as a new JIRA integration. &nbsp;The mobile client portion of the application is the major focus of this update. &nbsp;ScanStar’s existing three Modules are updated for the new client operating systems and are now referred to as “Workflows”. &nbsp;A new Audit Workflow has been added for the purposes of enhancing the current Verify workflow’s capabilities and ease of use. &nbsp;</span></p>
-<p class="rvps2"><span class="rvts9"><br/></span></p>
-<p class="rvps2"><span class="rvts6"><br/></span></p>
+
+
 <p class="rvps2"><span class="rvts6">Support for the following technologies has been added:</span></p>
 <ul style="text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;">
 <li class="rvps5"><span class="rvts8">On-board Camera - Allows capture of barcode tags as well as the acquisition of images to assign to assets. &nbsp;</span></li>
