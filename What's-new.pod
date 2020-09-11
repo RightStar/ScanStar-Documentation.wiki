@@ -40,9 +40,9 @@
 
 <div id="topic_header">
 			<div id="topic_header_nav">
-				<a href="./FAQs"><img src="img/arrow_left.png" alt="Previous"/></a>
-				
-				<a href="../Getting%20Started"><img src="img/arrow_right.png" alt="Next"/></a>
+				<a href="./FAQs">< Previous</a>
+				&nbsp;&nbsp;&nbsp;
+				<a href="../Getting%20Started">Next ></a>
 				
 				</div>
 			<div class="clear"></div>
