@@ -44,7 +44,7 @@
 				
 				</div>
 			<div id="topic_header_nav">
-				<a href="../FAQs">Next ></a>
+				<a href="./FAQs">Next ></a>
 				
 				</div>
 			<div class="clear"></div>
