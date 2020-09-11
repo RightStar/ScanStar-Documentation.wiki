@@ -5,11 +5,11 @@
     <meta name="generator" content="HelpNDoc Professional Edition 4.7.0.681">
 	<meta name="keywords" content=", , Server Requirements, Scanner Requirements, Security Token">
 	
-	<link type="text/css" rel="stylesheet" media="all" href="./css/reset.css" />
-	<link type="text/css" rel="stylesheet" media="all" href="./css/base.css" />
-	<link type="text/css" rel="stylesheet" media="all" href="./css/hnd.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
 	<!--[if lte IE 8]>
-		<link type="text/css" rel="stylesheet" media="all" href="./css/ielte8.css" />
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
 	<![endif]-->
 	<style type="text/css">
 		#topic_header
@@ -17,8 +17,8 @@
 			background-color: #EFEFEF;
 		}
 	</style>
-	<script type="text/javascript" src="./js/jquery.min.js"></script>
-	<script type="text/javascript" src="./js/hnd.js"></script>
+	<script type="text/javascript" src="js/jquery.min.js"></script>
+	<script type="text/javascript" src="js/hnd.js"></script>
 	<script type="text/javascript">
 		$(document).ready(function()
 		{
@@ -43,9 +43,9 @@
 				
 			<div id="topic_header_nav">
 			
-				<a href="GettingStarted.html">< Previous</a>
+				<a href="./Getting-Started">< Previous</a>
 				&nbsp;&nbsp;&nbsp;
-				<a href="Installation.html">Next ></a>
+				<a href="./Installation">Next ></a>
 				
 				</div>
 			<div class="clear"></div>
