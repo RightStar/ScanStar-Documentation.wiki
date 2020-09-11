@@ -54,12 +54,12 @@
 		
 <p></p>
 <p class="rvps13"><a name="_Toc352137562"></a>
-<span class="rvts21">Server Requirements</span></p>
+<span class="rvts21"><h3>Server Requirements</h3></span></p>
 <p class="rvps13"><span class="rvts27">A server is not required for the SmartPhone version of ScanStar</span></p>
 
 <p class="rvps13"><a name="_Toc352137565"></a>
-<span class="rvts21">Scanner Requirements</span></p>
-<p class="rvps16"><span class="rvts31">Minimum Requirements: </span></p>
+<span class="rvts21"><h3>Scanner Requirements</h3></span></p>
+<p class="rvps16"><span class="rvts31"><i>Minimum Requirements: </i></span></p>
 <p class="rvps16"><span class="rvts6">One smartphone running on </span><span class="rvts30">Android</span><span class="rvts6"> v4.4 API level 19 or higher or </span><span class="rvts30">iOS</span><span class="rvts6"> 11.2 and higher. &nbsp;Also referred as “the scanner" in this</span></p>
 <p class="rvps16"><span class="rvts6">document. The smartphone also requires a camera with auto focus and at least 5 mega-pixels for optimal performance to scan the bar</span></p>
 <p class="rvps16"><span class="rvts6">codes. &nbsp;</span></p>
